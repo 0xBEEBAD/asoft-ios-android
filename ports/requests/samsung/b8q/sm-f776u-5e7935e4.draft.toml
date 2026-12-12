@@ -46,6 +46,7 @@ return = "untested"
 # zone_gpu = ["gpuss-"]    # zone kinds and how many: gpuss-# (11)
 # zone_ddr = ["ddr"]    # zone kinds and how many: ddr (1)
 # zone_xo  = []    # no zone kind starts with "xo"
+#   zone_skin: no zone kind looks like a case sensor (skin, shell, quiet, case, board, pa-therm, pa_therm, xo); the case_board and case_charger nodes below come first
 #   the kernel's trips of the cpu kinds, whole degrees: 105, 112, 114, 125, 135. skin, soc, battery and heat are in tenths
 #   of a degree and come from runs on the phone, not from these; looser than the default needs reviewed.
 # case_board   = "/sys/class/sec/sec-ap-thermistor/temperature"    # the file is there; tenths of a degree
